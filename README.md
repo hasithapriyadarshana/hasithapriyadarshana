@@ -1,7 +1,8 @@
 <h1 align="center">Hi, I'm Hasitha Priyadarshana</h1>
+
 <p align="center">
-  <a href="https://www.hasithapriyadarshana.com" target="_blank">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=00C9A7&size=25&center=true&vCenter=true&width=700&height=100&lines=ICT+Undergraduate+%7C+Network+Technology;CCNA+Certified+%7C+Fortinet+NSE+3;Network+Engineer+%7C+Web+Developer;Building+Secure+and+Modern+Solutions" alt="Typing SVG" />
+  <a href="https://www.hasithapriyadarshana.com">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&color=00C9A7&size=25&center=true&vCenter=true&width=700&height=100&lines=ICT+Undergraduate+%7C+Network+Technology;CCNA+Certified+%7C+Fortinet+NSE+3;Building+Secure+and+Modern+Solutions" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -17,11 +18,15 @@
 - Co-Chairperson of CryptX 2.0.
 - Currently exploring Enterprise Networking, Network Security, Automation, and Cloud Technologies.
 - Open to Network Engineering Internships, Freelance Projects, and Technology Collaborations.
-- Portfolio: [hasithapriyadarshana.com](https://www.hasithapriyadarshana.com)
-- Email: [hasitha.connect@gmail.com](mailto:hasitha.connect@gmail.com)
+
+**Portfolio:** [hasithapriyadarshana.com](https://www.hasithapriyadarshana.com)
+
+**Email:** [hasitha.connect@gmail.com](mailto:hasitha.connect@gmail.com)
+
 ---
 
 ## Connect With Me
+
 <p align="center">
   <a href="https://www.hasithapriyadarshana.com">
     <img src="https://img.shields.io/badge/Portfolio-00C9A7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
